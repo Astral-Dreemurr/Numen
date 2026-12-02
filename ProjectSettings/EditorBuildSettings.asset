@@ -6,7 +6,23 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/MainMenuScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/RoadMapScene.unity
+    guid: 0479698da9038cd4ca0bd215eaa4e71f
+  - enabled: 1
+    path: Assets/Scenes/Stage1Story.unity
+    guid: 1adab0fc832727c4ca1b3339387a0972
+  - enabled: 1
+    path: Assets/Scenes/Stage2Story.unity
+    guid: 670d56fac2f13ee4e870ca4c79ac1853
+  - enabled: 1
+    path: Assets/Scenes/Stage3Story.unity
+    guid: ff1b8ab743cba7a4098973762d6e2b74
+  - enabled: 1
+    path: Assets/Scenes/StageBossStory.unity
+    guid: a2e0035ffec0df34eab2c43508a63cbf
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
